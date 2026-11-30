@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escribe una tarea</title>
+  <script src="script.js" defer></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+</head>
+
+<body class="p-4 d-flex align-content-center justify-content-center flex-column">
+  <form action="" class="form-control w-50 mx-auto mt-4 p-3 border-dark">
+    <label for="presupuesto">Ingrese su presupuesto:</label>
+    <input type="number" id="presupuesto" class="form-control">
+
+    <label for="nombre">Ingrese el nombre del gasto</label>
+    <input type="text" id="nombre" class="form-control">
+
+    <label for="valor">valor</label>
+    <input type="number" id="valor" class="form-control">
+
+    <div class="d-flex justify-content-center">
+      <button class="mt-4">Agregar gasto</button>
+    </div>
+  </form>
+  <div class="mt-3" id="mensaje">
+    <h3>Lista de gastos</h3>
+    <ul id="lista">
+    </ul>
+
+  </div>
+  <div class="mt-3">
+    <h3>Resumen</h3>
+    <p id="resumen"></p>
+  </div>
+</body>
+
+</html>
